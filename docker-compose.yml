@@ -7,15 +7,12 @@ services:
       restart_policy:
         condition: on-failure
         max_attempts: 10
-    expose:
-      - ${PORT}
     environment:
-      - NODE_ENV=production
-      - PORT=${PORT}
+      NODE_ENV: production
+      PORT: ${PORT}
     networks:
-      - cloudflared
+      cloudflared: {}
 
 networks:
   cloudflared:
     external: true
-
