@@ -10,9 +10,3 @@ services:
     environment:
       NODE_ENV: production
       PORT: ${PORT}
-    networks:
-      cloudflared: {}
-
-networks:
-  cloudflared:
-    external: true
